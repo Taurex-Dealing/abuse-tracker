@@ -81,26 +81,6 @@
       "jira_pushed": "YES"
     },
     {
-      "id": "1792562309012",
-      "date": "2026-10-21",
-      "cu_number": "246345",
-      "login": "2110001646",
-      "name": "juan li",
-      "ib": "896",
-      "account_manager": "",
-      "country": "China",
-      "jira_ticket": "https://zenfinex.atlassian.net/servicedesk/customer/portal/12/DTS-21937",
-      "withdrawals_blocked": "YES",
-      "crm_note": "YES",
-      "close_only": "YES",
-      "amount_to_deduct": "4140.93",
-      "email_sent": "YES",
-      "adjusted": "YES",
-      "funding_release": "YES",
-      "account_closed": "YES",
-      "jira_pushed": "YES"
-    },
-    {
       "id": "1792562982542",
       "date": "2026-10-21",
       "cu_number": "357276",
@@ -258,6 +238,26 @@
       "adjusted": "NO",
       "funding_release": "",
       "account_closed": "",
+      "jira_pushed": "YES"
+    },
+    {
+      "id": "1792562309012",
+      "date": "2026-10-21",
+      "cu_number": "246345",
+      "login": "2110001646",
+      "name": "juan li",
+      "ib": "896",
+      "account_manager": "",
+      "country": "China",
+      "jira_ticket": "https://zenfinex.atlassian.net/servicedesk/customer/portal/12/DTS-21937",
+      "withdrawals_blocked": "YES",
+      "crm_note": "YES",
+      "close_only": "YES",
+      "amount_to_deduct": "4140.93",
+      "email_sent": "YES",
+      "adjusted": "YES",
+      "funding_release": "YES",
+      "account_closed": "YES",
       "jira_pushed": "YES"
     },
     {
