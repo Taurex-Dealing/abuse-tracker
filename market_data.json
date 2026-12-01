@@ -89,7 +89,7 @@
       "ib": "896",
       "account_manager": "",
       "country": "China",
-      "jira_ticket": "",
+      "jira_ticket": "https://zenfinex.atlassian.net/servicedesk/customer/portal/12/DTS-21937",
       "withdrawals_blocked": "YES",
       "crm_note": "YES",
       "close_only": "YES",
