@@ -9,7 +9,7 @@
       "ib": "3647",
       "account_manager": "",
       "country": "China",
-      "jira_ticket": "",
+      "jira_ticket": "https://zenfinex.atlassian.net/browse/DTS-22599",
       "withdrawals_blocked": "YES",
       "crm_note": "YES",
       "close_only": "YES",
